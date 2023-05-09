@@ -1,6 +1,8 @@
 import socket
 import sys
 
+import utils.transport
+import utils.session
 def Main():
 	
 	#setting server and port as command line parameters
